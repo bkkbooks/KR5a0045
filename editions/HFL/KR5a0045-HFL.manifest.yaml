@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5a0045/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0045/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 玉清無上靈寶自然北斗本生真經
+  date: '2015-08-28 23:35:19.683124'
+  source:
+    repository: kanripo
+    path: KR5a0045
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0045_000-HFL.yaml, hash: 'sha256:e797deaef74694053d97fb79bdc245f16308c1a437f17932e9043d5dca7bebc3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0045_000-HFL.markers.yaml, hash: 'sha256:8f09cb7822dec84a5641ce8d090f211a0a4611456d78db3f8820d45a18159fbe'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0045_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1072
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:1bf41df9859e35ade3a945c55c4fa52f1885056e0fe23ac2dd51884d0a23f436
